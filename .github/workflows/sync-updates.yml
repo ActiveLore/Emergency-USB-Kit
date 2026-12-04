@@ -17,7 +17,7 @@ jobs:
       - name: Checkout Emergency-USB-Kit
         uses: actions/checkout@v4
         with:
-          repository: flaneurette/Emergency-USB-Kit
+          repository: activelore/Emergency-USB-Kit
           token: ${{ secrets.PAT }}
           path: emergency-usb-kit
       
@@ -25,7 +25,7 @@ jobs:
       - name: Checkout Server-Scripts
         uses: actions/checkout@v4
         with:
-          repository: flaneurette/Server-Scripts
+          repository: activelore/Server-Scripts
           token: ${{ secrets.PAT }}
           path: Server-Scripts
       
@@ -40,7 +40,7 @@ jobs:
       - name: Checkout Health-Library
         uses: actions/checkout@v4
         with:
-          repository: flaneurette/Health-Library
+          repository: activelore/Health-Library
           token: ${{ secrets.PAT }}
           path: Health-Library
       
